@@ -1,0 +1,5 @@
+# Java compilation classes
+*.class
+
+# User Local Databases
+data/
